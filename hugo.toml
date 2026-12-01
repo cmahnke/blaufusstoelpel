@@ -81,7 +81,7 @@ defaultMarkdownHandler = 'goldmark'
 
 [mediaTypes]
   [mediaTypes."application/ld+json"]
-    suffixes = ["json"]
+    suffixes = ["json", "jsonld"]
 
 # See https://www.loc.gov/preservation/digital/formats/fdd/fdd000538.shtml
   [mediaTypes."image/jxl"]
@@ -147,7 +147,7 @@ defaultMarkdownHandler = 'goldmark'
 
 [security]
   [security.http]
-    mediaTypes = ['^application/json$', '^application/json;\s?charset=[uU][tT][fF]-8$', '^application/sparql-results\+json;\s?charset=[uU][tT][fF]-8$']
+    mediaTypes = ['^application/json$', '^application/json;\s?charset=[uU][tT][fF]-8$', '^application/ld\+json$', '^application/ld\+json;\s?charset=[uU][tT][fF]-8$', '^application/sparql-results\+json;\s?charset=[uU][tT][fF]-8$']
 
 [params.js]
   format = "esm"
